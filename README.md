@@ -1,0 +1,1 @@
+# sayinin_tek_cift_oldugunu_bulma
